@@ -1,0 +1,6 @@
+{
+  "name": "Forno Pizza",
+  "description": "Authentic wood-fired pizza restaurant landing page featuring a stunning hero section and promotional video.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
